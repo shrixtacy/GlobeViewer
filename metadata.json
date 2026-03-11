@@ -1,0 +1,5 @@
+{
+  "name": "WorldPulse",
+  "description": "A real-time interactive Digital Twin of Earth dashboard that visualizes global activity across multiple data layers including aviation, shipping, traffic, news, environment, technology, exploration, economy, and global events.",
+  "requestFramePermissions": []
+}
